@@ -1,0 +1,17 @@
+name: viper_voice_translator
+description: Live system audio, mic, and combined translator with RTL and full language support.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.3.3
+
+flutter:
+  uses-material-design: true
